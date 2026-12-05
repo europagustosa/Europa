@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Europa Gustosa | Menu</title>
+  <link rel="stylesheet" href="Torrefranca_ITCFinalProject.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">Europa <span>Gustosa</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="Menu.html">Menu</a>
+        <a href="About.html">About & Location</a>
+        <a href="Contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Our Full Menu</h1>
+      <p>Search by dish name or filter by category and dietary preference.</p>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="section">
+    <div class="container">
+
+      <!-- Search & Filter Controls -->
+      <div class="menu-controls">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search dishes (e.g., Carbonara, Pizza, Garlic)..."
+          onkeyup="filterMenu()"
+        />
+
+        <div class="filter-buttons">
+          <button class="filter-btn active" onclick="setFilter('all', this)">All</button>
+          <button class="filter-btn" onclick="setFilter('pastas', this)">Pastas</button>
+          <button class="filter-btn" onclick="setFilter('pizzas', this)">Pizzas</button>
+          <button class="filter-btn" onclick="setFilter('burger', this)">Burger</button>
+          <button class="filter-btn" onclick="setFilter('addons', this)">Add-Ons</button>
+          <button class="filter-btn" onclick="setFilter('vegetarian', this)">Vegetarian</button>
+          <button class="filter-btn" onclick="setFilter('spicy', this)">Spicy</button>
+        </div>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="grid-3">
+        <!-- Pastas -->
+        <article class="dish-card menu-item" data-category="pastas" data-tags="spicy">
+          <img src="images/aglio olio.jpf" alt="Aglio Olio" />
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3>Aglio Olio</h3>
+              <span class="price">₱295</span>
+            </div>
+            <p>Classic olive oil, toasted garlic, parsley, and red chili flakes.</p>
+            <span class="tag">Pastas</span>
+            <span class="tag tag-spicy">Spicy</span>
+          </div>
+        </article>
+
+        <article class="dish-card menu-item" data-category="pastas" data-tags="vegetarian">
+          <img src="images/cheese n' tomato gnocchi.jpg" alt="Queso y tomate gnocchi" />
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3>Queso y tomate gnocchi</h3>
+              <span class="price">₱225</span>
+            </div>
+            <p>Soft potato gnocchi simmered in rich tomato sauce and melted cheese.</p>
+            <span class="tag">Pastas</span>
+            <span class="tag tag-veg">Vegetarian</span>
+          </div>
+        </article>
+
+        <article class="dish-card menu-item" data-category="pastas" data-tags="">
+          <img src="images/spaghetti bolognese.jpg" alt="Spaghetti Bolognese" />
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3>Spaghetti Bolognese</h3>
+              <span class="price">₱275</span>
+            </div>
+            <p>Hearty slow-cooked minced beef and tomato herb sauce over spaghetti.</p>
+            <span class="tag">Pastas</span>
+          </div>
+        </article>
+
+        <article class="dish-card menu-item" data-category="pastas" data-tags="">
+          <img src="images/carbonara.jpg" alt="Carbonara" />
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3>Carbonara</h3>
+              <span class="price">₱275</span>
+            </div>
+            <p>Creamy egg and parmesan emulsion tossed with crispy cured pork and black pepper.</p>
+            <span class="tag">Pastas</span>
+          </div>
+        </article>
+
+        <article class="dish-card menu-item" data-category="pastas" data-tags="">
+          <img src="images/lasagna.jpg" alt="Lasagna" />
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3>Lasagna</h3>
+              <span class="price">₱250</span>
+            </div>
+            <p>Oven-baked pasta layers with savory meat sauce, béchamel, and golden cheese.</p>
+            <span class="tag">Pastas</span>
+          </div>
+        </article>
+
+        <!-- Pizzas -->
+        <article class="dish-card menu-item" data-category="pizzas" data-tags="vegetarian">
+          <img src="images/pizza margherita.jpg" alt="Pizza Margherita" />
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3>Pizza Margherita</h3>
+              <span class="price">₱725</span>
+            </div>
+            <p>Tomato sauce, fresh mozzarella, sweet basil leaves, and olive oil drizzle.</p>
+            <span class="tag">Pizzas</span>
+            <span class="tag tag-veg">Vegetarian</span>
+          </div>
+        </article>
+
+        <article class="dish-card menu-item" data-category="pizzas" data-tags="">
+          <img src="images/pizza taglio.png" alt="Pizza al Taglio" />
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3>Pizza al Taglio</h3>
+              <span class="price">₱705</span>
+            </div>
+            <p>Roman-style rectangular baked pizza with airy crust and savory toppings.</p>
+            <span class="tag">Pizzas</span>
+          </div>
+        </article>
+
+        <article class="dish-card menu-item" data-category="pizzas" data-tags="vegetarian">
+          <img src="images/pizza spinach.jpg" alt="Pizza Spinach" />
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3>Pizza Spinach</h3>
+              <span class="price">₱715</span>
+            </div>
+            <p>Creamy white cheese base topped with sautéed baby spinach and roasted garlic.</p>
+            <span class="tag">Pizzas</span>
+            <span class="tag tag-veg">Vegetarian</span>
+          </div>
+        </article>
+
+        <!-- Burger -->
+        <article class="dish-card menu-item" data-category="burger" data-tags="">
+          <img src="images/hamburger.jpg" alt="Hamburger" />
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3>Hamburger</h3>
+              <span class="price">₱215</span>
+            </div>
+            <p>Juicy grilled beef patty on a toasted bun with crisp lettuce, tomato, and house sauce.</p>
+            <span class="tag">Burger</span>
+          </div>
+        </article>
+
+        <!-- Add-Ons -->
+        <article class="dish-card menu-item" data-category="addons" data-tags="vegetarian">
+          <img src="images/french fries.jpg" alt="French Fries" />
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3>French Fries</h3>
+              <span class="price">₱115</span>
+            </div>
+            <p>Golden crispy skin-on potato fries seasoned with sea salt.</p>
+            <span class="tag">Add-Ons</span>
+            <span class="tag tag-veg">Vegetarian</span>
+          </div>
+        </article>
+
+        <article class="dish-card menu-item" data-category="addons" data-tags="">
+          <img src="images/croquettes.jpg" alt="Croquettes" />
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3>Croquettes</h3>
+              <span class="price">₱105</span>
+            </div>
+            <p>Crunchy golden-fried béchamel and potato bites with a creamy center.</p>
+            <span class="tag">Add-Ons</span>
+          </div>
+        </article>
+
+        <article class="dish-card menu-item" data-category="addons" data-tags="vegetarian">
+          <img src="images/garlic bread.jpg" alt="Garlic Bread" />
+          <div class="dish-info">
+            <div class="dish-header">
+              <h3>Garlic Bread</h3>
+              <span class="price">₱70</span>
+            </div>
+            <p>Toasted baguette slices brushed with roasted garlic herb butter.</p>
+            <span class="tag">Add-Ons</span>
+            <span class="tag tag-veg">Vegetarian</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 Europa Gustosa. All rights reserved.</p>
+      <p>
+        Ermita, Manila •
+        <a href="https://www.instagram.com/europagustosa/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Minimal JavaScript (22 lines for search and category filter) -->
+  <script>
+    let currentFilter = "all";
+
+    function setFilter(category, btn) {
+      currentFilter = category;
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      filterMenu();
+    }
+
+    function filterMenu() {
+      const searchText = document.getElementById("searchInput").value.toLowerCase();
+      const items = document.querySelectorAll(".menu-item");
+
+      items.forEach(item => {
+        const name = item.querySelector("h3").textContent.toLowerCase();
+        const category = item.dataset.category;
+        const tags = item.dataset.tags;
+
+        const matchesCategory = currentFilter === "all" || category === currentFilter || tags.includes(currentFilter);
+        const matchesSearch = name.includes(searchText);
+
+        item.style.display = (matchesCategory && matchesSearch) ? "block" : "none";
+      });
+    }
+  </script>
+
+</body>
+</html>
